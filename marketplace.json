@@ -1,0 +1,6 @@
+{
+  "name": "agp-marketplace",
+  "description": "Custom plugins marketplace for AGP's Claude Code extensions",
+  "maintainer": "AGP",
+  "plugins": ["openai-agents-sdk"]
+}
